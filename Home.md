@@ -4,6 +4,8 @@
 
 [[How to use Git|Using Git]]
 
+[[Issues with GitHub|Issues-with-GitHub]]
+
 # Meeting Notes
 
 * [[Sync-Up 2017-09-08|Sync-Up-2017-09-08]]
