@@ -1,4 +1,4 @@
 # Quick Links
-[Getting everything setup](#getting-everything-setup)
+[Getting everything setup](Home#getting-everything-setup)
 
-[Meeting Notes](#meeting-notes)
+[Meeting Notes](Home#meeting-notes)
