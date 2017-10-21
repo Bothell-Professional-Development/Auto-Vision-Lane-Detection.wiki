@@ -1,5 +1,6 @@
 A good reference for svn users:
  - https://www.git-tower.com/blog/git-for-subversion-users-cheat-sheet/
+ - http://assets.osteele.com/images/2008/git-transport.png
 
 For our project, it starts with downloading **TortoiseGit** per [Project ramp up](Project ramp up)
 
