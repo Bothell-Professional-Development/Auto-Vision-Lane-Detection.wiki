@@ -49,3 +49,4 @@ Development of computer vision system specifically to detect lane markings only.
 * [[Sync-Up 2017-12-01|Sync-Up-2017-12-01]]
 * [[Sync-Up 2017-12-08|Sync-Up-2017-12-08]]
 * [[Sync-Up 2017-12-20|Sync-Up-2017-12-20]]
+* [[Sync-Up 2017-12-29|Sync-Up-2017-12-29]]
